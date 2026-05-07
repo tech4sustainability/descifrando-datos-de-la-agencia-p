@@ -6,8 +6,8 @@
   --card: #ffffff;
   --text: #0e1a2b;
   --muted: #5a6b7c;
-  --accent: #1ed99b;
-  --accent-dark: #0f8f6c;
+  --accent: #4aa3ff;
+  --accent-dark: #1f67c8;
   --white: #ffffff;
   --border: rgba(15, 43, 74, 0.12);
   --shadow: 0 24px 60px rgba(3, 12, 24, 0.18);
@@ -63,8 +63,8 @@ img {
   width: 42px;
   height: 42px;
   border-radius: 12px;
-  background: linear-gradient(135deg, var(--accent), #6df3c1);
-  color: #02201a;
+  background: linear-gradient(135deg, var(--accent), #9fd0ff);
+  color: #062347;
   font-weight: 700;
 }
 
@@ -88,7 +88,7 @@ img {
   inset: 0;
   background-image: linear-gradient(
       120deg,
-      rgba(30, 217, 155, 0.14),
+      rgba(74, 163, 255, 0.16),
       transparent 55%
     ),
     linear-gradient(0deg, rgba(255, 255, 255, 0.05), transparent 65%);
@@ -145,7 +145,7 @@ img {
 
 .panel {
   background: rgba(15, 43, 74, 0.8);
-  border: 1px solid rgba(30, 217, 155, 0.2);
+  border: 1px solid rgba(74, 163, 255, 0.22);
   border-radius: 20px;
   padding: 2rem;
   box-shadow: var(--shadow);
@@ -205,7 +205,7 @@ img {
 }
 
 .section-accent {
-  background: #eef6f3;
+  background: #f3faff;
 }
 
 .section-header {
@@ -256,7 +256,7 @@ img {
   border-radius: 12px;
   display: grid;
   place-items: center;
-  background: rgba(30, 217, 155, 0.12);
+  background: rgba(74, 163, 255, 0.14);
   color: var(--accent-dark);
   font-size: 1.4rem;
   margin-bottom: 1rem;
@@ -295,7 +295,7 @@ img {
   width: 42px;
   height: 42px;
   border-radius: 12px;
-  background: rgba(30, 217, 155, 0.2);
+  background: rgba(74, 163, 255, 0.18);
   color: var(--accent);
   display: grid;
   place-items: center;
